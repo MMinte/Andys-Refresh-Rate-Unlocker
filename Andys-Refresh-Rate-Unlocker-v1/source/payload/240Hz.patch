@@ -1,0 +1,11 @@
+--- a/src/core/protocol.h
++++ b/src/core/protocol.h
+@@ -77,7 +77,7 @@
+ #define DISPLAY_MAX_WIDTH     7680u
+ #define DISPLAY_MAX_HEIGHT    4320u
+ #define DISPLAY_MIN_REFRESH   24u
+-#define DISPLAY_MAX_REFRESH   120u
++#define DISPLAY_MAX_REFRESH   240u
+ 
+ #pragma pack(push, 1)
+ typedef struct {
